@@ -1,0 +1,6 @@
+.venv/
+.source/
+.sandbox/
+.bootstrap/
+__pycache__/
+.pytest_cache/
